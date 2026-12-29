@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 175｜Amber-backlit Ivory Paper-cut Vignette
+# XXD Panel 175｜Amber-Lit Scene · Layered Bas-Relief · Paper Wall Hanging
 
 **Turns your photo into a small layered ivory paper sculpture with warm amber light glowing between the layers.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Neon-lit streets and shipping containers fade into layers of plain white paper. Warm amber light slips through the paper seams, like a tiny lamp tucked inside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Give the dense grass plenty of bare paper"><br><strong>Give the dense grass plenty of bare paper</strong><br>In the riverside morning-run scene, the bottom line at the left reads “Keep going.” Grass blades and runners fill the lower part, leaving the upper right open. The paper shapes are densely cut; that open space is what makes each blade's cut edge easy to pick out.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A red seal marks the cargo port"><br><strong>A red seal marks the cargo port</strong><br>In the sunset harbour image, ivory paper with thin cut edges forms the gantry cranes and shipping containers. A red seal sits below the English text. This hard-edged industrial scene is arranged like a traditional Chinese painting.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The paper is white, so where do the layers come from? From the little bit of light shining through the seams. Leave a tiny gap between the front and back layers and let amber light leak through; the front layer seems to lift forward while the one behind recedes. The same trick works for a cat on a windowsill: cut the cat and the window frame as separate layers.
+
+Copy this line:
+
+> Layered paper bas-relief, subject takes up 20%–25%, the rest left as warm ivory-white negative space; visible cut edges on the paper pieces, amber backlight shining through the seams, pale tea-brown shadows, less than 1% vermilion accents.
+
+**When to use it:** Street photos or landscapes with clear foreground and background. Layered paper can open up the depth: an overpass, a narrow alley, a riverside path.
+
+**Formerly:** Amber-backlit Ivory Paper-cut Vignette<br>**Keywords:** Miniature paper sculpture · Warm ivory paper · Amber backlight · Tiny subject · 75–80% whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 175 prompt.
 
-- **What it looks like:** A few of the photo's most telling elements are simplified into a multi-layer paper relief: pierced paper-cut shapes and stacked sheets with visible fibres, cut edges, light creases and paper thickness, as if a small scene were growing out of the page. The subject takes only about 20–25% of the space and the other 75–80% is calm, clean white. The colours are warm white, ivory and cream, with only slight shifts of pale apricot, light sand gold or warm beige-grey between layers; a soft amber backlight glows through the gaps, and shadows are pale tea-brown and sand-brown rather than grey-black. Vermilion or ink takes up less than 1%, and a few words sit quietly in the white space.
-- **Keywords:** Miniature paper sculpture · Warm ivory paper · Amber backlight · Tiny subject · 75–80% whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

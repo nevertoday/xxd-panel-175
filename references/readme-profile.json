@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 175｜Amber-backlit Ivory Paper-cut Vignette: rebuilds a few essential elements of a photo as a minimalist miniature paper sculpture — multi-layer paper relief, pierced paper-cut and stacked sheets with fine fibres, cut edges, light creases and visible thickness, as if growing out of the page — taking only about 20–25% of the space, with 75–80% left as quiet whitespace. Warm ivory tonal palette (warm white, ivory, cream, pale apricot, light sand gold) lit by a soft amber backlight between the layers, tea-brown and sand-brown shadows instead of grey-black, and under 1% vermilion, rouge or deep ink as an accent. A few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-175 or asks for backlit paper-cut, layered paper relief or ivory paper sculpture vignette from a photo.",
+  "skill_description": "XXD Panel 175｜Amber-Lit Scene · Layered Bas-Relief · Paper Wall Hanging: rebuilds a few essential elements of a photo as a minimalist miniature paper sculpture — multi-layer paper relief, pierced paper-cut and stacked sheets with fine fibres, cut edges, light creases and visible thickness, as if growing out of the page — taking only about 20–25% of the space, with 75–80% left as quiet whitespace. Warm ivory tonal palette (warm white, ivory, cream, pale apricot, light sand gold) lit by a soft amber backlight between the layers, tea-brown and sand-brown shadows instead of grey-black, and under 1% vermilion, rouge or deep ink as an accent. A few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-175 or asks for backlit paper-cut, layered paper relief or ivory paper sculpture vignette from a photo. Formerly Amber-backlit Ivory Paper-cut Vignette.",
   "short_description": "琥珀光小景·多层浅浮雕·纸艺壁饰：把照片做成一小件层叠的象牙色纸雕，纸层之间透出暖暖的琥珀光",
   "zh-CN": {
     "name": "琥珀光小景·多层浅浮雕·纸艺壁饰",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Amber-backlit Ivory Paper-cut Vignette",
+    "name": "Amber-Lit Scene · Layered Bas-Relief · Paper Wall Hanging",
+    "old_name": "Amber-backlit Ivory Paper-cut Vignette",
+    "open": "Neon-lit streets and shipping containers fade into layers of plain white paper. Warm amber light slips through the paper seams, like a tiny lamp tucked inside.",
+    "points": [
+      {
+        "title": "Give the dense grass plenty of bare paper",
+        "text": "In the riverside morning-run scene, the bottom line at the left reads “Keep going.” Grass blades and runners fill the lower part, leaving the upper right open. The paper shapes are densely cut; that open space is what makes each blade's cut edge easy to pick out.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "A red seal marks the cargo port",
+        "text": "In the sunset harbour image, ivory paper with thin cut edges forms the gantry cranes and shipping containers. A red seal sits below the English text. This hard-edged industrial scene is arranged like a traditional Chinese painting.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "The paper is white, so where do the layers come from? From the little bit of light shining through the seams. Leave a tiny gap between the front and back layers and let amber light leak through; the front layer seems to lift forward while the one behind recedes. The same trick works for a cat on a windowsill: cut the cat and the window frame as separate layers.",
+    "trick_prompt": "Layered paper bas-relief, subject takes up 20%–25%, the rest left as warm ivory-white negative space; visible cut edges on the paper pieces, amber backlight shining through the seams, pale tea-brown shadows, less than 1% vermilion accents.",
+    "when": "Street photos or landscapes with clear foreground and background. Layered paper can open up the depth: an overpass, a narrow alley, a riverside path.",
     "tagline": "Turns your photo into a small layered ivory paper sculpture with warm amber light glowing between the layers.",
     "look": "A few of the photo's most telling elements are simplified into a multi-layer paper relief: pierced paper-cut shapes and stacked sheets with visible fibres, cut edges, light creases and paper thickness, as if a small scene were growing out of the page. The subject takes only about 20–25% of the space and the other 75–80% is calm, clean white. The colours are warm white, ivory and cream, with only slight shifts of pale apricot, light sand gold or warm beige-grey between layers; a soft amber backlight glows through the gaps, and shadows are pale tea-brown and sand-brown rather than grey-black. Vermilion or ink takes up less than 1%, and a few words sit quietly in the white space.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "琥珀の透過光と象牙色の紙彫小景",
-    "tagline": "写真を重ねた象牙色の小さな紙彫りにし、紙の層のあいだから温かな琥珀色の光をこぼします。",
+    "name": "琥珀色の小景・多層の浅い紙レリーフ・紙の壁飾り",
+    "old_name": "琥珀の透過光と象牙色の紙彫小景",
+    "open": "街じゅうのネオンとコンテナが、何層もの白い紙片になっていきます。紙のすき間から暖かな琥珀色の光が漏れて、小さな灯りを隠しているようです。",
+    "points": [
+      {
+        "title": "草の葉のそばに広い余白",
+        "text": "川辺を走る人の絵では、左側の最後の行に「Keep going.」とあります。草の葉と走る人たちは下に集まり、右上方は空いています。紙片を細かく切ってあるからこそ、まわりに余白があると、草の葉1本1本の切り口が見分けやすくなります。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "貨物港に押された赤い印",
+        "text": "夕日の港の絵では、薄い紙の切り口を見せながら重ねたアイボリー色の紙で、ガントリークレーンとコンテナを作っています。上の英語の下には、赤い印章が押されています。無骨な重工業の景色が、伝統的な書画のような構えになります。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "紙は白いのに、立体感はどこから来るのでしょう。紙のすき間から漏れる光です。前後の層をほんの少し離すと、琥珀色の光がすき間から差し込み、手前の層は浮き上がり、奥の層は後ろへ下がって見えます。窓辺の猫を描くときにも使えます。猫と窓枠をそれぞれ別の層に切り抜けば十分です。",
+    "trick_prompt": "多層の紙レリーフ、主役は画面の20%–25%、残りは暖かなアイボリー色の余白。紙片に切り口を残し、紙のすき間から琥珀色の光を背後から漏らす。薄い茶褐色の影、朱色は1%未満の差し色。",
+    "when": "前景と背景がはっきりした街のスナップ写真や風景では、紙の層を重ねると奥行きを出せます。高架橋、細い路地、川辺の遊歩道などに向いています。",
+    "tagline": "写真を小さな多層の象牙色の紙レリーフに仕立て、紙の層のあいだから暖かな琥珀色の光が差します。",
     "look": "写真でいちばん象徴的なものをいくつか選び、多層の紙の浅浮彫に簡略化します。透かし切り紙と重ねた紙片で、紙の繊維、切り口、軽い押し跡、紙の厚みが見え、紙面から小さな景色が生えてきたようです。主役は画面のおよそ 20〜25% だけで、残りの 75〜80% は静かで清潔な余白です。色は温かな白、象牙色、クリーム色で、層ごとに淡い杏色、薄い砂金色、温かな灰ベージュがわずかに変わり、やわらかな琥珀色の逆光が層のすき間から透けます。影は灰黒ではなく淡い茶褐色や砂色です。朱や墨は 1% 未満で、言葉は余白に静かに少しだけ入ります。",
     "traits": [
-      "ミニチュアの紙彫り",
-      "温かな象牙色の紙",
-      "琥珀色の逆光",
+      "ミニチュアの紙レリーフ",
+      "暖かなアイボリー色の紙",
+      "背面から差す琥珀色の光",
       "ごく小さな主役",
-      "75〜80% の余白"
+      "75〜80%の余白"
     ],
     "good": [
       "シルエットにすると趣が出る主役：松、塔、鶴、傘をさす人",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "호박빛 역광의 상아색 종이 조각",
-    "tagline": "사진을 겹겹이 쌓은 작은 상아색 종이 조각으로 만들고, 종이층 사이로 따뜻한 호박빛이 새어 나오게 합니다.",
+    "name": "호박빛 작은 풍경 · 다층 얕은 부조 · 종이 벽장식",
+    "old_name": "호박빛 역광의 상아색 종이 조각",
+    "open": "거리의 네온과 컨테이너가 몇 겹의 흰 종이 조각으로 바래요. 종이 틈새로 따뜻한 호박빛이 새어 나와, 작은 등이 숨겨진 듯해요.",
+    "points": [
+      {
+        "title": "빽빽한 풀잎 옆에 넓은 여백",
+        "text": "강변에서 아침 달리기를 하는 그림에는 왼쪽 문구의 마지막 줄에 'Keep going.'이라고 적혀 있어요. 풀잎과 달리는 사람들은 아래쪽에 놓여 있고, 오른쪽 위는 비어 있어요. 종이 조각을 촘촘히 오려냈기 때문에, 가장자리에 여백을 두면 풀잎 하나하나의 잘린 선이 또렷하게 보여요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "화물 항구에 찍힌 붉은 도장",
+        "text": "해 질 녘 항구 그림은 얇은 종이의 잘린 가장자리가 드러나도록 미색 종이를 겹쳐 갠트리 크레인과 컨테이너를 만들었어요. 위쪽 영문 아래에는 붉은 도장이 찍혀 있어요. 딱딱한 중공업 풍경이 이렇게 전통 서화의 화면처럼 짜였어요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "종이는 흰색인데, 층은 어떻게 보일까요? 종이 틈새로 새어 나오는 빛 덕분이에요. 앞뒤 두 겹을 살짝 띄우면 호박색 빛이 틈으로 새어 나와 앞쪽 종이는 도드라지고, 뒤쪽 종이는 물러나요. 창턱의 고양이를 그릴 때도 잘 통해요. 고양이와 창틀을 각각 한 겹씩 오리면 돼요.",
+    "trick_prompt": "다층 종이 공예 얕은 부조, 주제가 화면의 20%–25%를 차지, 나머지는 따뜻한 아이보리색 여백, 종이 조각의 절단면 표현, 종이 틈새로 호박빛 역광, 옅은 차갈색 그림자, 주홍색 포인트는 1% 미만",
+    "when": "앞뒤 풍경이 뚜렷한 거리 사진이나 풍경에 잘 맞아요. 종이 층을 겹치면 깊이감이 살아나요. 고가도로, 좁은 골목, 강변 산책길에 잘 어울려요.",
+    "tagline": "사진을 따뜻한 호박빛이 종이 층 사이로 비치는, 작고 겹겹이 쌓인 아이보리색 종이 조각으로 바꿔요.",
     "look": "사진에서 가장 상징적인 것 몇 가지를 여러 겹의 종이 얕은 부조로 단순하게 만듭니다. 투각 종이 오리기와 겹친 종이 조각으로, 종이 섬유, 잘린 가장자리, 가벼운 눌린 자국, 종이 두께가 보여 종이 면에서 작은 풍경이 자라난 것 같습니다. 주인공은 화면의 약 20~25%만 차지하고 나머지 75~80%는 고요하고 깨끗한 여백입니다. 색은 따뜻한 흰색, 상아색, 크림색이며 층마다 연한 살구, 옅은 모래빛 금색, 따뜻한 회베이지가 아주 조금씩 다르고, 부드러운 호박빛 역광이 틈 사이로 비칩니다. 그림자는 회흑색이 아니라 연한 찻빛 갈색과 모래빛 갈색입니다. 주홍이나 먹색은 1% 미만이고, 글은 여백에 조용히 조금만 들어갑니다.",
     "traits": [
       "미니어처 종이 조각",
-      "따뜻한 상아색 종이",
+      "따뜻한 아이보리색 종이",
       "호박빛 역광",
-      "아주 작은 주인공",
-      "75~80% 여백"
+      "아주 작은 피사체",
+      "75–80% 여백"
     ],
     "good": [
       "실루엣으로 만들면 운치 있는 주인공: 소나무, 탑, 학, 우산 쓴 사람",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مشهد ورقي عاجي بإضاءة كهرمانية خلفية",
-    "tagline": "يحوّل صورتك إلى منحوتة ورقية عاجية صغيرة متعددة الطبقات، يتسلل بين طبقاتها ضوء كهرماني دافئ.",
+    "name": "مشهد بضوء كهرماني · نقش ورقي متعدد الطبقات · لوحة جدارية ورقية",
+    "old_name": "مشهد ورقي عاجي بإضاءة كهرمانية خلفية",
+    "open": "تبهت أضواء النيون في الشارع وحاويات الشحن، وتتحول إلى طبقات من قصاصات ورقية بيضاء. يتسلل ضوء كهرماني دافئ من شقوق الورق، كأن مصباحاً صغيراً مخبأً فيها.",
+    "points": [
+      {
+        "title": "فراغ واسع يُظهر أوراق العشب الكثيفة",
+        "text": "في مشهد الركض صباحاً على ضفة النهر، كُتبت عبارة «Keep going.» في السطر الأخير على اليسار. تتوزع أوراق العشب والعداؤون في الأسفل، وتبقى الجهة العليا اليمنى فارغة. قُصّت القصاصات بتفاصيل كثيفة، ولهذا بالذات تظهر فتحة قصّ كل نصل عشبي بوضوح بفضل المساحة الفارغة حوله.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "ختم أحمر على ميناء الشحن",
+        "text": "في مشهد الميناء عند الغروب، ترسم طبقات من قصاصات ورقية عاجية رقيقة الرافعات الجسرية وحاويات الشحن. وتحت العنوان الإنجليزي يظهر ختم أحمر. هكذا اتخذ المشهد الصناعي الثقيل هيئة لوحة صينية تقليدية عليها كتابة وختم.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "الورق أبيض، فمن أين تأتي الطبقات؟ من الضوء الذي يتسرب عبر شقوق الورق. اترك فراغاً ضئيلاً بين الطبقة الأمامية والخلفية، ودع الضوء الكهرماني يتسلل من الشق؛ عندها تبدو الطبقة الأمامية بارزة وتتراجع الخلفية. وتنجح الفكرة أيضاً عند رسم قط على حافة النافذة: قصّ القط وإطار النافذة في طبقتين منفصلتين.",
+    "trick_prompt": "نقش بارز ورقي متعدد الطبقات، يشغل العنصر الرئيسي 20%–25%، مع مساحة فارغة بلون العاج الدافئ في بقية الصورة؛ حواف مقصوصة للقصاصات الورقية، ضوء خلفي كهرماني يتسلل من الشقوق، ظلال بنية بلون الشاي الفاتح، ولمسات من أحمر زنجفري بنسبة تقل عن 1%.",
+    "when": "في صور الشوارع أو المناظر الطبيعية ذات مقدمة وخلفية واضحتين، تُبرز طبقات الورق عمق المشهد: جسر علوي، زقاق ضيق، أو ممشى على ضفة النهر.",
+    "tagline": "يحوّل صورتك إلى قطعة صغيرة من النحت الورقي ذي الطبقات بلون العاج، ويتوهج ضوء كهرماني دافئ بين طبقاتها.",
     "look": "تُبسَّط بضعة عناصر هي الأكثر دلالة في الصورة إلى نحت ورقي بارز متعدد الطبقات: أشكال ورق مخرّم وصفائح متراكبة تظهر فيها الألياف والحواف المقصوصة والطيّات الخفيفة وسماكة الورق، كأن مشهداً صغيراً ينبت من الصفحة. لا يشغل العنصر إلا نحو 20 إلى 25 بالمئة من المساحة، والباقي، 75 إلى 80 بالمئة، فراغ أبيض هادئ ونظيف. الألوان أبيض دافئ وعاجي وكريمي، مع فروق طفيفة فقط بين الطبقات من المشمشي الباهت أو الذهبي الرملي الفاتح أو البيج الرمادي الدافئ، ويتوهج ضوء خلفي كهرماني ناعم عبر الفجوات، والظلال بني شاي فاتح وبني رملي لا رمادي أسود. لا يتجاوز القرمزي أو الحبر 1 بالمئة، وتقع كلمات قليلة بهدوء في الفراغ.",
     "traits": [
-      "منحوتة ورقية مصغرة",
-      "ورق عاجي دافئ",
-      "إضاءة كهرمانية خلفية",
-      "عنصر صغير جداً",
-      "فراغ 75–80 بالمئة"
+      "نحت ورقي مصغّر",
+      "ورق بلون العاج الدافئ",
+      "ضوء خلفي كهرماني",
+      "عنصر رئيسي بالغ الصغر",
+      "مساحة فارغة تشغل 75–80% من الصورة"
     ],
     "good": [
       "عناصر بحدود موحية تناسب الصورة الظلية: صنوبرة، معبد برجي، طائر كركي، شخص يحمل مظلة",
